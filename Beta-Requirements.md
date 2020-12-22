@@ -6,17 +6,18 @@ Landing Page
 Dashboard for Estimation
 
 * Manage
-** ⏫ Create new game 
-** ⏫ See old games
-** 🔼 Manage Teams 
-** 🔽 Manage card decks
+* * ⏫ Create new game 
+* * ⏫ See old games
+* * 🔼 Manage Teams 
+* * 🔽 Manage card decks
 
 * The actual estimation
-** ⏫ Show story to be estimated
-** 🔽 Estimation timer
-** ⏫ Finish estimation and show results
-** 🔼 Disussion and final result
-** ⏫ Move to next story
+* * ⏫ Show story to be estimated
+* * 🔽 Estimation timer
+* * ⏫ Finish estimation and show results
+* * 🔼 Disussion and final result
+* * ⏫ Move to next story
+* * ⏬ Chat
 
 * Story Input
 ** 🔽 Jira

@@ -6,10 +6,10 @@ Landing Page
 Dashboard for Estimation
 
 * Manage
-* * ⏫ Create new game 
-* * ⏫ See old games
-* * 🔼 Manage Teams 
-* * 🔽 Manage card decks
+* ⏫ Create new game 
+* ⏫ See old games
+* 🔼 Manage Teams 
+* 🔽 Manage card decks
 
 * The actual estimation
 * * ⏫ Show story to be estimated

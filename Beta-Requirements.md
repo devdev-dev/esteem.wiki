@@ -21,6 +21,8 @@ The actual estimation
 * ⏫ Move to next story
 
 * ⏬ Chat
+* ⏬ Confidence Level
+
 Story Input
 * 🔽 Jira
   * 🔽Import
